@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700;800&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --border: rgba(0, 0, 0, 0.10);
+  }
+  .dark {
+    --border: rgba(255, 255, 255, 0.12);
+  }
+  body {
+    @apply bg-light-50 dark:bg-dark-900 text-neutral-900 dark:text-white font-sans transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .border-theme {
+    border-color: var(--border);
+  }
+}

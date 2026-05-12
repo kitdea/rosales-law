@@ -1,0 +1,73 @@
+<h2>Site Architecture & Page Structure</h2>
+<p class="subtitle">Full design overview — section 1 of 3. Review and let me know if anything needs to change.</p>
+
+<div class="section">
+  <h3>Tech Stack</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;">
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:14px;">
+      <div class="label">Frontend</div>
+      <ul style="margin:8px 0 0;padding-left:16px;font-size:13px;line-height:1.8;">
+        <li>Next.js 14 — App Router</li>
+        <li>TypeScript</li>
+        <li>Tailwind CSS</li>
+        <li>@react-three/fiber + Three.js</li>
+        <li>next-intl — EN + Filipino i18n</li>
+      </ul>
+    </div>
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:14px;">
+      <div class="label">Backend / Services</div>
+      <ul style="margin:8px 0 0;padding-left:16px;font-size:13px;line-height:1.8;">
+        <li>Sanity CMS — content management</li>
+        <li>Resend — contact form emails</li>
+        <li>Vercel — hosting & deployment</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Page Map</h3>
+  <div style="margin-top:12px;font-size:13px;font-family:monospace;line-height:2;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:16px;">
+    <div style="color:#c9a84c;">/[locale]</div>
+    <div style="padding-left:20px;">├── <span style="color:#fff;">/ (Home)</span> <span style="color:#555;">— Hero + Three.js + Practice Areas + About snippet + CTA</span></div>
+    <div style="padding-left:20px;">├── <span style="color:#fff;">/about</span> <span style="color:#555;">— Firm story + Attorney profiles</span></div>
+    <div style="padding-left:20px;">├── <span style="color:#fff;">/practice-areas</span> <span style="color:#555;">— Grid of all 7 areas</span></div>
+    <div style="padding-left:20px;">│   └── <span style="color:#fff;">/practice-areas/[slug]</span> <span style="color:#555;">— Individual practice area detail</span></div>
+    <div style="padding-left:20px;">└── <span style="color:#fff;">/contact</span> <span style="color:#555;">— Form + phone + office + consultation CTA</span></div>
+    <div style="margin-top:8px;color:#555;">Locales: /en/... and /fil/...</div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Sanity Content Types</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;">
+    <div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:12px;">
+      <div class="label" style="color:#c9a84c;">Attorney</div>
+      <div style="font-size:12px;color:#888;margin-top:6px;line-height:1.7;">name, photo, bio (EN+FIL),<br>credentials, bar number</div>
+    </div>
+    <div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:12px;">
+      <div class="label" style="color:#c9a84c;">Practice Area</div>
+      <div style="font-size:12px;color:#888;margin-top:6px;line-height:1.7;">title, slug, description (EN+FIL),<br>icon, hero image</div>
+    </div>
+    <div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:12px;">
+      <div class="label" style="color:#c9a84c;">Testimonial</div>
+      <div style="font-size:12px;color:#888;margin-top:6px;line-height:1.7;">quote (EN+FIL), client name,<br>practice area, rating</div>
+    </div>
+    <div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:12px;">
+      <div class="label" style="color:#c9a84c;">Site Settings</div>
+      <div style="font-size:12px;color:#888;margin-top:6px;line-height:1.7;">phone, address, email,<br>social links, office hours</div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>i18n Strategy</h3>
+  <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:14px;font-size:13px;line-height:1.8;">
+    <strong>next-intl</strong> handles all routing and translations.<br>
+    UI strings live in <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;">messages/en.json</code> and <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;">messages/fil.json</code>.<br>
+    CMS content (bios, descriptions) has localized fields directly in Sanity.<br>
+    Language toggle in the header switches locale, persisted in cookie.
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:20px;">Does this architecture look right? Let me know in the terminal — then I'll show the homepage layout.</p>

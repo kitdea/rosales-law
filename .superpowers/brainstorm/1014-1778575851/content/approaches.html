@@ -1,0 +1,44 @@
+<h2>Architecture Approaches</h2>
+<p class="subtitle">Three ways to build the Rosales Law site. Each trades off simplicity vs. flexibility.</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Static Site — Next.js App Router + SSG <span style="font-size:11px;color:#c9a84c;margin-left:8px;">★ Recommended</span></h3>
+      <p>All pages statically generated at build time. Content lives in code (TypeScript/MDX). Deployed to Vercel in minutes. Blazing fast, perfect SEO, zero backend.</p>
+      <div class="pros-cons" style="margin-top:12px;">
+        <div class="pros"><h4>Pros</h4><ul><li>Fastest possible load times</li><li>Best SEO out of the box</li><li>Cheapest to host (Vercel free tier)</li><li>Simplest architecture</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>Content updates require code change + redeploy</li><li>No built-in contact form backend (needs Formspree/Resend)</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Static + Headless CMS (Sanity or Contentful)</h3>
+      <p>Same Next.js App Router frontend, but attorney bios, practice area descriptions, and blog posts are managed through a visual CMS dashboard. Staff can update content without touching code.</p>
+      <div class="pros-cons" style="margin-top:12px;">
+        <div class="pros"><h4>Pros</h4><ul><li>Non-developers can update content</li><li>Scales well as the firm grows</li><li>Easy to add a blog / news section</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>More complex setup</li><li>CMS has monthly cost at scale</li><li>Overkill if only one person updates content</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Full-Stack — Next.js App Router + Server Actions</h3>
+      <p>Server-side rendering, contact form handled by Next.js Server Actions, optional database for storing leads. More dynamic, but more to maintain.</p>
+      <div class="pros-cons" style="margin-top:12px;">
+        <div class="pros"><h4>Pros</h4><ul><li>Built-in contact form handling</li><li>Can store & manage leads in a database</li><li>Room to grow into a client portal</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>Needs a server / database to manage</li><li>Higher hosting cost</li><li>More complex for what is still a brochure site</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:24px;"><strong>My recommendation: A.</strong> Start simple, ship fast. A CMS or server actions can always be added later — you can't un-complicate a premature architecture. Click to select, then confirm in terminal.</p>

@@ -1,0 +1,161 @@
+<h2>Homepage Layout — Alternative</h2>
+<p class="subtitle">A more cinematic, full-screen approach. The 3D shape dominates the hero, text is minimal and centered.</p>
+
+<div class="mockup">
+  <div class="mockup-header">/ (Home) — Cinematic Layout</div>
+  <div class="mockup-body" style="padding:0;overflow:hidden;">
+
+    <!-- NAV — transparent overlay style -->
+    <div style="background:transparent;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2;border-bottom:1px solid rgba(201,168,76,0.1);">
+      <span style="color:#c9a84c;font-size:11px;letter-spacing:4px;font-weight:300;">ROSALES <span style="font-weight:700;">LAW</span></span>
+      <div style="display:flex;gap:20px;align-items:center;">
+        <span style="color:#666;font-size:10px;">About</span>
+        <span style="color:#666;font-size:10px;">Practice Areas</span>
+        <span style="color:#666;font-size:10px;">Contact</span>
+        <div style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);border-radius:20px;padding:3px 10px;display:flex;gap:8px;">
+          <span style="color:#c9a84c;font-size:9px;">EN</span>
+          <span style="color:#444;font-size:9px;">FIL</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO — full screen, centered, 3D shape fills entire background -->
+    <div style="background:#070709;min-height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;text-align:center;padding:40px 24px;">
+      <!-- Large centered 3D wireframe -->
+      <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0.15;">
+        <svg viewBox="0 0 260 260" style="width:260px;height:260px;">
+          <polygon points="130,10 240,70 240,190 130,250 20,190 20,70" fill="none" stroke="#c9a84c" stroke-width="1"/>
+          <polygon points="130,35 215,80 215,180 130,225 45,180 45,80" fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.7"/>
+          <polygon points="130,60 190,90 190,170 130,200 70,170 70,90" fill="none" stroke="#c9a84c" stroke-width="0.5" opacity="0.5"/>
+          <line x1="130" y1="10" x2="130" y2="60" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="240" y1="70" x2="190" y2="90" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="240" y1="190" x2="190" y2="170" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="130" y1="250" x2="130" y2="200" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="20" y1="190" x2="70" y2="170" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="20" y1="70" x2="70" y2="90" stroke="#c9a84c" stroke-width="0.4" opacity="0.3"/>
+          <line x1="45" y1="80" x2="215" y2="180" stroke="#c9a84c" stroke-width="0.3" opacity="0.15"/>
+          <line x1="215" y1="80" x2="45" y2="180" stroke="#c9a84c" stroke-width="0.3" opacity="0.15"/>
+        </svg>
+      </div>
+      <!-- Centered hero text -->
+      <div style="position:relative;z-index:1;">
+        <div style="color:#c9a84c;font-size:8px;letter-spacing:4px;text-transform:uppercase;margin-bottom:14px;opacity:0.8;">Filipino-American Law Firm</div>
+        <div style="color:#fff;font-size:32px;font-weight:800;line-height:1.1;margin-bottom:6px;letter-spacing:-1px;">ROSALES LAW</div>
+        <div style="width:40px;height:1px;background:#c9a84c;margin:12px auto;"></div>
+        <div style="color:#aaa;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;">Justice. Honor. Results.</div>
+        <div style="display:flex;gap:10px;justify-content:center;">
+          <div style="background:#c9a84c;color:#070709;font-size:9px;font-weight:700;padding:10px 20px;border-radius:2px;letter-spacing:2px;">FREE CONSULTATION</div>
+          <div style="border:1px solid rgba(201,168,76,0.4);color:#c9a84c;font-size:9px;padding:10px 20px;border-radius:2px;letter-spacing:2px;">OUR SERVICES</div>
+        </div>
+        <div style="color:#555;font-size:9px;margin-top:16px;letter-spacing:1px;">↓ SCROLL</div>
+      </div>
+    </div>
+
+    <!-- MARQUEE / TRUST BAR -->
+    <div style="background:rgba(201,168,76,0.08);border-top:1px solid rgba(201,168,76,0.2);border-bottom:1px solid rgba(201,168,76,0.2);padding:8px 24px;display:flex;gap:24px;justify-content:center;align-items:center;">
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Personal Injury</span>
+      <span style="color:#333;">·</span>
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Immigration</span>
+      <span style="color:#333;">·</span>
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Criminal Defense</span>
+      <span style="color:#333;">·</span>
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Family Law</span>
+      <span style="color:#333;">·</span>
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Corporate</span>
+      <span style="color:#333;">·</span>
+      <span style="color:#c9a84c;font-size:8px;letter-spacing:2px;text-transform:uppercase;">Real Estate</span>
+    </div>
+
+    <!-- PRACTICE AREAS — large feature cards, 2 columns -->
+    <div style="background:#070709;padding:20px 24px;">
+      <div style="color:#c9a84c;font-size:8px;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px;text-align:center;">How We Can Help</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.15);border-radius:6px;padding:14px;display:flex;gap:10px;align-items:flex-start;">
+          <span style="font-size:18px;flex-shrink:0;">⚖️</span>
+          <div>
+            <div style="color:#fff;font-size:10px;font-weight:700;margin-bottom:3px;">Personal Injury</div>
+            <div style="color:#666;font-size:9px;line-height:1.5;">Car accidents, slip & fall, wrongful death</div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.15);border-radius:6px;padding:14px;display:flex;gap:10px;align-items:flex-start;">
+          <span style="font-size:18px;flex-shrink:0;">🌏</span>
+          <div>
+            <div style="color:#fff;font-size:10px;font-weight:700;margin-bottom:3px;">Immigration</div>
+            <div style="color:#666;font-size:9px;line-height:1.5;">Visas, green cards, citizenship</div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.15);border-radius:6px;padding:14px;display:flex;gap:10px;align-items:flex-start;">
+          <span style="font-size:18px;flex-shrink:0;">🛡️</span>
+          <div>
+            <div style="color:#fff;font-size:10px;font-weight:700;margin-bottom:3px;">Criminal Defense</div>
+            <div style="color:#666;font-size:9px;line-height:1.5;">DUI, assault, drug charges</div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.15);border-radius:6px;padding:14px;display:flex;gap:10px;align-items:flex-start;">
+          <span style="font-size:18px;flex-shrink:0;">👨‍👩‍👧</span>
+          <div>
+            <div style="color:#fff;font-size:10px;font-weight:700;margin-bottom:3px;">Family Law</div>
+            <div style="color:#666;font-size:9px;line-height:1.5;">Divorce, custody, adoption</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:12px;">
+        <span style="color:#c9a84c;font-size:9px;letter-spacing:2px;border-bottom:1px solid rgba(201,168,76,0.3);">VIEW ALL 7 PRACTICE AREAS →</span>
+      </div>
+    </div>
+
+    <!-- ABOUT + STAT STRIP -->
+    <div style="background:#0d0d12;padding:20px 24px;border-top:1px solid rgba(201,168,76,0.1);">
+      <div style="display:grid;grid-template-columns:3fr 1fr 1fr 1fr;gap:16px;align-items:center;">
+        <div>
+          <div style="color:#c9a84c;font-size:8px;letter-spacing:3px;text-transform:uppercase;margin-bottom:8px;">About Rosales Law</div>
+          <div style="color:#ddd;font-size:11px;line-height:1.7;">A trusted law firm built for the Filipino-American community. We fight for your rights in English and Filipino — because you deserve a lawyer who truly understands you.</div>
+          <div style="color:#c9a84c;font-size:9px;margin-top:10px;letter-spacing:1px;">Meet Our Team →</div>
+        </div>
+        <div style="text-align:center;border-left:1px solid rgba(201,168,76,0.1);padding-left:16px;">
+          <div style="color:#c9a84c;font-size:22px;font-weight:800;">7</div>
+          <div style="color:#666;font-size:8px;letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Practice Areas</div>
+        </div>
+        <div style="text-align:center;border-left:1px solid rgba(201,168,76,0.1);padding-left:16px;">
+          <div style="color:#c9a84c;font-size:22px;font-weight:800;">2</div>
+          <div style="color:#666;font-size:8px;letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Languages</div>
+        </div>
+        <div style="text-align:center;border-left:1px solid rgba(201,168,76,0.1);padding-left:16px;">
+          <div style="color:#c9a84c;font-size:22px;font-weight:800;">Free</div>
+          <div style="color:#666;font-size:8px;letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Consultation</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER CTA -->
+    <div style="background:#070709;padding:20px 24px;border-top:1px solid rgba(201,168,76,0.2);text-align:center;">
+      <div style="color:#888;font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Ready to get started?</div>
+      <div style="color:#fff;font-size:14px;font-weight:700;margin-bottom:12px;">We're here to fight for you.</div>
+      <div style="display:inline-block;background:#c9a84c;color:#070709;font-size:9px;font-weight:700;padding:10px 24px;border-radius:2px;letter-spacing:2px;">BOOK A FREE CONSULTATION</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="split" style="margin-top:20px;">
+  <div class="mockup">
+    <div class="mockup-header">Layout 1 — Side Hero</div>
+    <div class="mockup-body" style="font-size:11px;color:#888;line-height:1.7;">
+      3D shape offset to the right.<br>
+      Text left-aligned.<br>
+      More content above the fold.<br>
+      Feels like a traditional law firm site — elevated.
+    </div>
+  </div>
+  <div class="mockup">
+    <div class="mockup-header">Layout 2 — Cinematic (this one)</div>
+    <div class="mockup-body" style="font-size:11px;color:#888;line-height:1.7;">
+      3D shape centered, fills background.<br>
+      Text centered, minimal.<br>
+      Scroll-driven reveal of content.<br>
+      Feels like a premium brand — bold, distinctive.
+    </div>
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:20px;">Which layout do you prefer — Layout 1 (side hero) or Layout 2 (cinematic)? Let me know in the terminal.</p>

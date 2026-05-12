@@ -1,0 +1,86 @@
+<h2>Three.js Hero Animation</h2>
+<p class="subtitle">What should the 3D animation in the hero section look like? All options use dark backgrounds with gold accents.</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0a0a0f;padding:20px;min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;">
+      <!-- Particle field simulation -->
+      <div style="position:absolute;inset:0;overflow:hidden;">
+        <div style="position:absolute;width:3px;height:3px;background:#c9a84c;border-radius:50%;top:20%;left:15%;opacity:0.9;box-shadow:0 0 6px #c9a84c;"></div>
+        <div style="position:absolute;width:2px;height:2px;background:#c9a84c;border-radius:50%;top:35%;left:70%;opacity:0.6;box-shadow:0 0 4px #c9a84c;"></div>
+        <div style="position:absolute;width:2px;height:2px;background:#c9a84c;border-radius:50%;top:60%;left:40%;opacity:0.7;box-shadow:0 0 4px #c9a84c;"></div>
+        <div style="position:absolute;width:3px;height:3px;background:#c9a84c;border-radius:50%;top:75%;left:85%;opacity:0.5;box-shadow:0 0 6px #c9a84c;"></div>
+        <div style="position:absolute;width:1px;height:1px;background:#c9a84c;border-radius:50%;top:50%;left:20%;opacity:0.8;box-shadow:0 0 3px #c9a84c;"></div>
+        <div style="position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;top:15%;left:55%;opacity:0.3;"></div>
+        <div style="position:absolute;width:1px;height:1px;background:#fff;border-radius:50%;top:80%;left:30%;opacity:0.2;"></div>
+        <div style="position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;top:45%;left:90%;opacity:0.25;"></div>
+        <!-- Connection lines -->
+        <svg style="position:absolute;inset:0;width:100%;height:100%;" opacity="0.2">
+          <line x1="15%" y1="20%" x2="70%" y2="35%" stroke="#c9a84c" stroke-width="0.5"/>
+          <line x1="70%" y1="35%" x2="40%" y2="60%" stroke="#c9a84c" stroke-width="0.5"/>
+          <line x1="40%" y1="60%" x2="85%" y2="75%" stroke="#c9a84c" stroke-width="0.5"/>
+        </svg>
+      </div>
+      <div style="position:relative;z-index:1;text-align:center;">
+        <div style="color:#c9a84c;font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px;">Floating Particle Network</div>
+        <div style="color:#555;font-size:9px;">Thousands of connected gold particles drifting in 3D space</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Particle Network</h3>
+      <p>A vast field of gold and white particles connected by thin lines, slowly drifting in 3D. Evokes a sense of vast knowledge and interconnected systems. Subtle, elegant, mesmerizing.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0a0a0f;padding:20px;min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;">
+      <!-- Scales of justice / geometric shape -->
+      <div style="position:relative;z-index:1;text-align:center;">
+        <div style="width:60px;height:60px;margin:0 auto 10px;position:relative;">
+          <div style="position:absolute;inset:0;border:1.5px solid #c9a84c;transform:rotate(45deg);"></div>
+          <div style="position:absolute;inset:8px;border:1px solid rgba(201,168,76,0.4);transform:rotate(45deg);"></div>
+          <div style="position:absolute;inset:16px;background:rgba(201,168,76,0.1);transform:rotate(45deg);"></div>
+        </div>
+        <div style="color:#c9a84c;font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px;">Rotating 3D Geometry</div>
+        <div style="color:#555;font-size:9px;">Abstract low-poly shape slowly rotating</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Abstract 3D Shape</h3>
+      <p>A large, slowly rotating low-poly geometric form (like a crystalline sphere or abstract scales) made of gold wireframe. Clean, architectural, timeless. The shape fills the background as the hero text overlays it.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0a0a0f;padding:20px;min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;">
+      <!-- Wave / fluid simulation -->
+      <div style="position:absolute;inset:0;overflow:hidden;">
+        <svg style="width:100%;height:100%;" viewBox="0 0 300 180" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="wg" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:0"/>
+              <stop offset="50%" style="stop-color:#c9a84c;stop-opacity:0.6"/>
+              <stop offset="100%" style="stop-color:#c9a84c;stop-opacity:0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,100 Q75,70 150,90 Q225,110 300,80 L300,180 L0,180 Z" fill="rgba(201,168,76,0.05)"/>
+          <path d="M0,110 Q75,80 150,100 Q225,120 300,90" stroke="url(#wg)" stroke-width="1" fill="none"/>
+          <path d="M0,90 Q75,60 150,80 Q225,100 300,70" stroke="rgba(201,168,76,0.3)" stroke-width="0.5" fill="none"/>
+          <path d="M0,120 Q75,95 150,115 Q225,135 300,105" stroke="rgba(201,168,76,0.15)" stroke-width="0.5" fill="none"/>
+        </svg>
+      </div>
+      <div style="position:relative;z-index:1;text-align:center;">
+        <div style="color:#c9a84c;font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px;">Fluid Wave Surface</div>
+        <div style="color:#555;font-size:9px;">Shimmering 3D mesh that responds to mouse movement</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Wave / Fluid Surface</h3>
+      <p>A rippling 3D mesh or fluid surface in gold that reacts to mouse movement. Creates a sense of motion and responsiveness. Dynamic, premium, interactive. Like liquid gold beneath the hero text.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:24px;">Click a card to select it, then confirm in the terminal.</p>
