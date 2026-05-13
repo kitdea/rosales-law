@@ -7,7 +7,11 @@
       "Bash(bash *)",
       "Bash(npx tsc *)",
       "Bash(echo \"TypeScript check exit code: $?\")",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(npm ls *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\franc\\\\Documents\\\\rosales-law\\\\src\" -Recurse | Select-Object -ExpandProperty FullName | ForEach-Object { $_ -replace [regex]::Escape\\(\"C:\\\\Users\\\\franc\\\\Documents\\\\rosales-law\"\\), \".\" })",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
