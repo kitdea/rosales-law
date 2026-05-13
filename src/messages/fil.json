@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Tahanan",
+    "about": "Tungkol Sa Amin",
+    "practiceAreas": "Mga Larangan ng Batas",
+    "contact": "Makipag-ugnayan",
+    "freeConsultation": "Libreng Konsultasyon"
+  },
+  "hero": {
+    "eyebrow": "Katarungan para sa Pamilyang Pilipino",
+    "tagline": "Katarungan. Karangalan. Tagumpay.",
+    "cta": "Libreng Konsultasyon",
+    "services": "Aming Serbisyo",
+    "scroll": "Mag-scroll"
+  },
+  "about": {
+    "title": "Para sa Komunidad na Pilipino",
+    "meetTeam": "Makilala ang Aming Koponan"
+  },
+  "practiceAreas": {
+    "title": "Mga Larangan ng Batas",
+    "learnMore": "Alamin Pa",
+    "howWeHelp": "Paano Kami Tumutulong"
+  },
+  "contact": {
+    "title": "Libreng Konsultasyon",
+    "subtitle": "Makipag-ugnayan",
+    "name": "Buong Pangalan",
+    "email": "Email Address",
+    "phone": "Numero ng Telepono",
+    "practiceArea": "Larangan ng Batas",
+    "message": "Ilarawan ang iyong sitwasyon",
+    "send": "Magpadala",
+    "sending": "Nagpapadala...",
+    "success": "Natanggap na! Makikipag-ugnayan kami sa inyo.",
+    "error": "May naganap na error. Subukan muli.",
+    "selectArea": "Pumili ng larangan"
+  },
+  "footer": {
+    "tagline": "Nandito kami para ipaglaban kayo.",
+    "cta": "Mag-book ng Libreng Konsultasyon",
+    "rights": "Lahat ng karapatan ay nakalaan."
+  },
+  "testimonials": {
+    "title": "Mga Testimonya ng Kliyente"
+  },
+  "theme": {
+    "light": "Light mode",
+    "dark": "Dark mode"
+  }
+}

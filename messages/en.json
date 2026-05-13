@@ -1,3 +1,51 @@
 {
-  "hello": "Hello"
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "practiceAreas": "Practice Areas",
+    "contact": "Contact",
+    "freeConsultation": "Free Consultation"
+  },
+  "hero": {
+    "eyebrow": "Filipino Law Firm",
+    "tagline": "Justice. Honor. Results.",
+    "cta": "Free Consultation",
+    "services": "Our Services",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "Built for the Filipino Community",
+    "meetTeam": "Meet the Team"
+  },
+  "practiceAreas": {
+    "title": "Our Practice Areas",
+    "learnMore": "Learn More",
+    "howWeHelp": "How We Help"
+  },
+  "contact": {
+    "title": "Free Consultation",
+    "subtitle": "Get In Touch",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "practiceArea": "Practice Area",
+    "message": "Describe your situation",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! We'll be in touch soon.",
+    "error": "Something went wrong. Please try again.",
+    "selectArea": "Select a practice area"
+  },
+  "footer": {
+    "tagline": "We're here to fight for you.",
+    "cta": "Book a Free Consultation",
+    "rights": "All rights reserved."
+  },
+  "testimonials": {
+    "title": "Client Testimonials"
+  },
+  "theme": {
+    "light": "Light mode",
+    "dark": "Dark mode"
+  }
 }
